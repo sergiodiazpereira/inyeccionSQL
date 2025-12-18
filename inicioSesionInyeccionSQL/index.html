@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Login / Registro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login-box">
+    <h2>Iniciar sesión</h2>
+
+    <form action="procesarInicioSesion.php" method="POST">
+        <div class="input-group">
+            <input name="nombreUsuario" type="text" required>
+            <label>Usuario</label>
+        </div>
+
+        <div class="input-group">
+            <input name="contrasenia" type="password" required>
+            <label>Contraseña</label>
+        </div>
+
+        <div class="checkbox-group">
+            <input name="prepare" type="checkbox" id="prepare">
+            <label for="prepare">¿Usar método prepare?</label>
+        </div>
+
+        <button type="submit">Entrar</button>
+    </form>
+
+    <hr>
+
+    <h3>Registrarse</h3>
+
+    <form action="procesarRegistro.php" method="POST">
+        <div class="input-group">
+            <input name="nombreUsuario" type="text" required>
+            <label>Nuevo usuario</label>
+        </div>
+
+        <div class="input-group">
+            <input name="contrasenia" type="password" required>
+            <label>Contraseña</label>
+        </div>
+
+        <div class="input-group">
+            <input name="repetirContrasenia" type="password" required>
+            <label>Repetir contraseña</label>
+        </div>
+
+        <button type="submit" class="register-btn">Crear cuenta</button>
+    </form>
+</div>
+
+</body>
+</html>
