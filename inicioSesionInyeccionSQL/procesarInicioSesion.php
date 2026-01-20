@@ -25,6 +25,10 @@
 
         // Si el numero de filas devuelto es menor que 0, significará que no existe ningun usuario y contraseña con las credenciales introducidas
         if ($resultado->num_rows > 0) {
+
+            session_start();
+            $_SESSION['usuario'] = $_POST["nombreUsuario"];
+            
             $sql = "SELECT * FROM usuarios;";
             $resultado = $conexion->query($sql);
             while ($fila = $resultado->fetch_assoc()) {
